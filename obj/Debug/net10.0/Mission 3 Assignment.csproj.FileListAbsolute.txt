@@ -1,0 +1,14 @@
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/bin/Debug/net10.0/Mission 3 Assignment
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/bin/Debug/net10.0/Mission 3 Assignment.deps.json
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/bin/Debug/net10.0/Mission 3 Assignment.runtimeconfig.json
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/bin/Debug/net10.0/Mission 3 Assignment.dll
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/bin/Debug/net10.0/Mission 3 Assignment.pdb
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.AssemblyInfoInputs.cache
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.AssemblyInfo.cs
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.csproj.CoreCompileInputs.cache
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.dll
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/refint/Mission 3 Assignment.dll
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.pdb
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/Mission 3 Assignment.genruntimeconfig.cache
+/Users/clarkisa002/RiderProjects/Mission 3 Assignment/obj/Debug/net10.0/ref/Mission 3 Assignment.dll
